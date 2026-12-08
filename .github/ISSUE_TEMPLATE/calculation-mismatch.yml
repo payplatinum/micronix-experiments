@@ -1,0 +1,30 @@
+name: Report a calculation mismatch
+description: Report a result you can reproduce that differs from the checked-in reference.
+title: "[Reproduction] "
+body:
+  - type: markdown
+    attributes:
+      value: "Share a small synthetic example or link the public input. Reports in English or Russian are welcome."
+  - type: input
+    id: version
+    attributes:
+      label: Commit or version
+      description: Provide the Git commit or link used for the run.
+    validations:
+      required: true
+  - type: textarea
+    id: command
+    attributes:
+      label: Command and environment
+      description: Include the command, Python version, OS and any changes to the input.
+      render: text
+    validations:
+      required: true
+  - type: textarea
+    id: results
+    attributes:
+      label: Expected and observed results
+      description: Include the smallest difference that reproduces the issue.
+      render: text
+    validations:
+      required: true
