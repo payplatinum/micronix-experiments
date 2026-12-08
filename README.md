@@ -1,5 +1,7 @@
 # Micronix Experiments
 
+[![Verify experiments](https://github.com/payplatinum/micronix-experiments/actions/workflows/verify.yml/badge.svg?branch=main)](https://github.com/payplatinum/micronix-experiments/actions/workflows/verify.yml)
+
 Four worked examples from the Micronix CIO and CTO series. Each uses teaching data with explicit assumptions. The programs run locally with the Python standard library.
 
 | Example | What it calculates | Walkthrough |
@@ -22,3 +24,5 @@ python3 verify.py | diff -u results.json -
 The other arguments are `debt`, `platform`, and `diligence`. Change one assumption in the input and rerun the corresponding calculation to see which part of the decision changes. The SaaS example uses a deterministic two-stage queue. The published case describes the workload and the checks for taking the pilot to a test environment.
 
 [Micronix laboratory journal](https://micronix.info/en/lab/) · [CIO and CTO decisions in Russian](https://micronix.info/management/#cto-decisions)
+
+[Report a calculation mismatch](https://github.com/payplatinum/micronix-experiments/issues/new?template=calculation-mismatch.yml) · [License and reuse](LICENSE.md)
