@@ -1,0 +1,75 @@
+{
+  "saas": {
+    "duration_s": 60,
+    "standard_customers": 19,
+    "standard_requests_per_s": 2,
+    "enterprise_base_per_s": 10,
+    "enterprise_peak_per_s": 160,
+    "peak_start_s": 20,
+    "peak_end_s": 40,
+    "app_service_ms": [19, 21, 22, 24, 25],
+    "database_service_ms": [18, 22, 25, 28, 32],
+    "standard_p95_limit_ms": 120,
+    "enterprise_p95_limit_ms": 140,
+    "base_monthly_price": 240,
+    "support_hourly_cost": 45,
+    "term_months": 12,
+    "uplift_margin_percent": 35,
+    "offer_surcharge": 1050,
+    "alternatives": {
+      "shared": {
+        "shared_app_slots": 3, "shared_db_slots": 3, "enterprise_app_slots": 0, "enterprise_db_slots": 0,
+        "infra_delta": 30, "support_hours": 0.5, "setup": 180
+      },
+      "separate_db": {
+        "shared_app_slots": 3, "shared_db_slots": 3, "enterprise_app_slots": 0, "enterprise_db_slots": 5,
+        "infra_delta": 105, "support_hours": 2, "setup": 480
+      },
+      "dedicated": {
+        "shared_app_slots": 3, "shared_db_slots": 3, "enterprise_app_slots": 5, "enterprise_db_slots": 5,
+        "infra_delta": 310, "support_hours": 5, "setup": 1500
+      }
+    },
+    "dedicated_stress_support_hours": 8
+  },
+  "debt": {
+    "period_months": 12,
+    "changes_per_month": 14,
+    "low_changes_per_month": 4,
+    "quarter_capacity_hours": 200,
+    "hourly_cost": 45,
+    "alternatives": {
+      "keep": {"setup_hours": 0, "extra_hours_per_change": 2.5, "monthly_incident_hours": 6},
+      "patch": {"setup_hours": 50, "extra_hours_per_change": 1.5, "monthly_incident_hours": 6},
+      "replace": {"setup_hours": 180, "extra_hours_per_change": 0.5, "monthly_incident_hours": 1},
+      "rewrite": {"setup_hours": 520, "extra_hours_per_change": 0.25, "monthly_incident_hours": 0.5}
+    }
+  },
+  "platform": {
+    "baseline_first_release_hours": [28, 33, 45, 48, 55, 61, 72, 80],
+    "pilot_first_release_hours": [6, 8, 9, 10, 12, 16, 19, 29],
+    "baseline_support_requests": 15,
+    "pilot_support_requests": 5,
+    "teams_with_next_eligible_change": 6,
+    "teams_using_platform_again": 5,
+    "setup_hours": 120,
+    "platform_maintenance_hours_per_month": 12,
+    "baseline_staff_hours_per_onboarding": 3.5,
+    "pilot_staff_hours_per_onboarding": 0.9,
+    "onboardings_per_month": 10,
+    "low_onboardings_per_month": 4
+  },
+  "diligence": {
+    "investigation_budget_kusd": 225,
+    "one_time_estimates_kusd": {
+      "build_handover": [18, 30],
+      "identity_separation": [28, 48],
+      "data_migration": [42, 76],
+      "knowledge_transfer": [16, 28]
+    },
+    "one_time_contingency_percent": 20,
+    "parallel_operation_monthly_kusd": 8,
+    "parallel_operation_months": [4, 7],
+    "evidence_status": {"confirmed": 8, "partial": 2, "unavailable": 2}
+  }
+}

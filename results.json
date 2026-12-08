@@ -1,0 +1,152 @@
+{
+  "saas": {
+    "latency": {
+      "shared": {
+        "base_standard": 57,
+        "base_enterprise": 57,
+        "peak_standard": 12372,
+        "peak_enterprise": 12389,
+        "pass": false
+      },
+      "separate_db": {
+        "base_standard": 57,
+        "base_enterprise": 57,
+        "peak_standard": 8868,
+        "peak_enterprise": 8878,
+        "pass": false
+      },
+      "dedicated": {
+        "base_standard": 57,
+        "base_enterprise": 57,
+        "peak_standard": 57,
+        "peak_enterprise": 57,
+        "pass": true
+      }
+    },
+    "price": {
+      "shared": {
+        "monthly_incremental": 67.5,
+        "minimum_surcharge": 103.85,
+        "minimum_total_price": 343.85
+      },
+      "separate_db": {
+        "monthly_incremental": 235.0,
+        "minimum_surcharge": 361.54,
+        "minimum_total_price": 601.54
+      },
+      "dedicated": {
+        "monthly_incremental": 660.0,
+        "minimum_surcharge": 1015.39,
+        "minimum_total_price": 1255.39
+      }
+    },
+    "dedicated_support_stress": {
+      "monthly_incremental": 795.0,
+      "minimum_surcharge": 1223.08,
+      "minimum_total_price": 1463.08,
+      "offer_margin_percent": 24.29
+    },
+    "max_support_hours_at_offer": 5.5,
+    "offered_total_price": 1290.0
+  },
+  "debt": {
+    "base": {
+      "keep": {
+        "residual_per_month": 41.0,
+        "total_hours": 492.0,
+        "fits_quarter": true,
+        "net_saved_hours": 0.0
+      },
+      "patch": {
+        "residual_per_month": 27.0,
+        "total_hours": 374.0,
+        "fits_quarter": true,
+        "net_saved_hours": 118.0
+      },
+      "replace": {
+        "residual_per_month": 8.0,
+        "total_hours": 276.0,
+        "fits_quarter": true,
+        "net_saved_hours": 216.0
+      },
+      "rewrite": {
+        "residual_per_month": 4.0,
+        "total_hours": 568.0,
+        "fits_quarter": false,
+        "net_saved_hours": -76.0
+      }
+    },
+    "low": {
+      "keep": {
+        "residual_per_month": 16.0,
+        "total_hours": 192.0,
+        "fits_quarter": true,
+        "net_saved_hours": 0.0
+      },
+      "patch": {
+        "residual_per_month": 12.0,
+        "total_hours": 194.0,
+        "fits_quarter": true,
+        "net_saved_hours": -2.0
+      },
+      "replace": {
+        "residual_per_month": 3.0,
+        "total_hours": 216.0,
+        "fits_quarter": true,
+        "net_saved_hours": -24.0
+      },
+      "rewrite": {
+        "residual_per_month": 1.5,
+        "total_hours": 538.0,
+        "fits_quarter": false,
+        "net_saved_hours": -346.0
+      }
+    },
+    "defer_three_months_hours": 99.0,
+    "defer_three_months_capacity_value": 4455.0
+  },
+  "platform": {
+    "baseline": {
+      "median_h": 51.5,
+      "p90_h": 80,
+      "support_per_onboarding": 1.875
+    },
+    "pilot": {
+      "median_h": 11.0,
+      "p90_h": 29,
+      "support_per_onboarding": 0.625
+    },
+    "reuse_percent": 83.33,
+    "base": {
+      "net_staff_hours_monthly": 14.0,
+      "payback_months": 8.57
+    },
+    "low": {
+      "net_staff_hours_monthly": -1.6,
+      "payback_months": null
+    }
+  },
+  "diligence": {
+    "one_time": [
+      104,
+      182
+    ],
+    "with_reserve": [
+      124.8,
+      218.4
+    ],
+    "overlap": [
+      32,
+      56
+    ],
+    "total": [
+      156.8,
+      274.4
+    ],
+    "remaining": [
+      68.2,
+      -49.4
+    ],
+    "total_evidence": 12
+  }
+}
